@@ -2,7 +2,7 @@
 
 function App(){
   return (
-    <p>Now I can render any React component on any DOM node I want using</p>
+    <p id="main">Now I can render any React component on any DOM node I want using</p>
   )
 }
 export default App;
